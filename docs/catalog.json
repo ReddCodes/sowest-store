@@ -1,0 +1,152 @@
+{
+  "format": 1,
+  "seq": 1797369983,
+  "published": "2026-12-15T21:26:23.061182800Z",
+  "store": {
+    "name": "SW Store",
+    "catalogUrls": ["https://reddcodes.github.io/sowest-store/catalog.json"]
+  },
+  "categories": [
+    {
+      "id": "car",
+      "emoji": "🚗",
+      "name": {
+        "fr": "Voiture",
+        "en": "Car",
+        "ar": "السيارة"
+      }
+    },
+    {
+      "id": "nav",
+      "emoji": "🧭",
+      "name": {
+        "fr": "Navigation",
+        "en": "Navigation",
+        "ar": "الملاحة"
+      }
+    },
+    {
+      "id": "media",
+      "emoji": "🎵",
+      "name": {
+        "fr": "Musique & vidéo",
+        "en": "Music & video",
+        "ar": "موسيقى وفيديو"
+      }
+    },
+    {
+      "id": "tools",
+      "emoji": "🛠",
+      "name": {
+        "fr": "Outils",
+        "en": "Tools",
+        "ar": "أدوات"
+      }
+    }
+  ],
+  "featured": ["coolray3d"],
+  "apps": [
+    {
+      "id": "store",
+      "pkg": "dz.sowest.store",
+      "name": "SW Store",
+      "changes": {
+        "fr": "Première version.",
+        "en": "First version.",
+        "ar": "الإصدار الأول."
+      },
+      "hidden": true,
+      "versionCode": 2,
+      "versionName": "1.1",
+      "minSdk": 28,
+      "size": 136590,
+      "sha256": "41b81bfe7514c979dcd1046ee850f5fdbc9f13afe119f42ab24a399f1f8463cc",
+      "signer": "c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8",
+      "apk": "https://github.com/ReddCodes/sowest-store/releases/download/apps/dz.sowest.store-2.apk",
+      "updated": "2026-12-15",
+      "icon": "https://reddcodes.github.io/sowest-store/icons/store-e0d3b27875.png"
+    },
+    {
+      "id": "coolray3d",
+      "pkg": "dz.sowest.home",
+      "name": "SW Home",
+      "summary": {
+        "fr": "Votre Coolray en 3D : couleurs, portes, vitres et toit ouvrant en direct.",
+        "en": "Your Coolray in 3D: colours, doors, windows and sunroof live.",
+        "ar": "سيارتك كولراي ثلاثية الأبعاد: الألوان والأبواب والنوافذ مباشرة."
+      },
+      "description": {
+        "fr": "Le modèle 3D du véhicule, relié à la voiture.\nTouchez une vitre pour l'ouvrir ou la fermer (à l'arrêt).",
+        "en": "The car's 3D model, live from the car.\nTouch a window to open or close it (when parked)."
+      },
+      "changes": {
+        "fr": "Première version.",
+        "en": "First version."
+      },
+      "category": "car",
+      "dev": "Red",
+      "carAccess": true,
+      "models": ["IHU624G"],
+      "grant": ["android.car.permission.CAR_SPEED"],
+      "versionCode": 23,
+      "versionName": "0.23",
+      "minSdk": 28,
+      "size": 41643951,
+      "sha256": "e3842dfaa5490cad47ea35576410665828f8dc3592bbf80a72b69440c91a5029",
+      "signer": "c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8",
+      "apk": "https://github.com/ReddCodes/sowest-store/releases/download/apps/dz.sowest.home-23.apk",
+      "updated": "2026-12-15",
+      "icon": "https://reddcodes.github.io/sowest-store/icons/coolray3d-970e2a6a53.png"
+    },
+    {
+      "id": "screenoff",
+      "pkg": "dz.sowest.screen",
+      "name": {
+        "fr": "Écran Off",
+        "en": "Screen Off",
+        "ar": "إطفاء الشاشة"
+      },
+      "summary": {
+        "fr": "Éteint vraiment l'écran d'un bouton.",
+        "en": "Really turns the screen off with one button.",
+        "ar": "يطفئ الشاشة بزر واحد."
+      },
+      "category": "tools",
+      "dev": "Red",
+      "versionCode": 2,
+      "versionName": "1.1",
+      "minSdk": 28,
+      "size": 58147,
+      "sha256": "04aeda986742b9a0e2bf9371baedcebd8d63141f07535ca059a76af2d62c4d51",
+      "signer": "82160f6f136aad31ca01372e41f1d72f68eeb86d8aa95e0006fefee6b6564d83",
+      "apk": "https://github.com/ReddCodes/sowest-store/releases/download/apps/dz.sowest.screen-2.apk",
+      "updated": "2026-12-15",
+      "icon": "https://reddcodes.github.io/sowest-store/icons/screenoff-0f79a5a90a.png"
+    },
+    {
+      "id": "recents",
+      "pkg": "dz.sowest.tasks",
+      "name": {
+        "fr": "Apps récentes",
+        "en": "Recent apps",
+        "ar": "التطبيقات الأخيرة"
+      },
+      "summary": {
+        "fr": "Glissez 3 doigts vers le bas pour changer d'application.",
+        "en": "Swipe down with 3 fingers to switch apps.",
+        "ar": "اسحب بثلاثة أصابع للأسفل للتنقل بين التطبيقات."
+      },
+      "category": "tools",
+      "dev": "Red",
+      "versionCode": 1,
+      "versionName": "1.0",
+      "minSdk": 28,
+      "size": 74616,
+      "sha256": "9d44f2c18b2cfa6973c47dac53946b54b11c1d0387464e955e7d81dc22d71836",
+      "signer": "c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8",
+      "apk": "https://github.com/ReddCodes/sowest-store/releases/download/apps/dz.sowest.tasks-1.apk",
+      "updated": "2026-12-15",
+      "icon": "https://reddcodes.github.io/sowest-store/icons/recents-773a2e9cc5.png"
+    }
+  ]
+}
