@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "seq": 1797371883,
-  "published": "2026-12-15T21:58:03.870079400Z",
+  "seq": 1797979750,
+  "published": "2026-12-22T22:49:10.026030500Z",
   "store": {
     "name": "SW Store",
     "catalogUrls": ["https://reddcodes.github.io/sowest-store/catalog.json"]
@@ -56,14 +56,14 @@
         "ar": "الإصدار الأول."
       },
       "hidden": true,
-      "versionCode": 2,
-      "versionName": "1.1",
+      "versionCode": 3,
+      "versionName": "1.2",
       "minSdk": 28,
-      "size": 136590,
-      "sha256": "41b81bfe7514c979dcd1046ee850f5fdbc9f13afe119f42ab24a399f1f8463cc",
+      "size": 136591,
+      "sha256": "fcc27320ad70de0a022b2031ef84f4562bb726229931d69eaa612155651974b4",
       "signer": "c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8",
-      "apk": "https://github.com/ReddCodes/sowest-store/releases/download/apps/dz.sowest.store-2.apk",
-      "updated": "2026-12-15",
+      "apk": "https://github.com/ReddCodes/sowest-store/releases/download/apps/dz.sowest.store-3.apk",
+      "updated": "2026-12-22",
       "icon": "https://reddcodes.github.io/sowest-store/icons/store-e0d3b27875.png"
     },
     {
