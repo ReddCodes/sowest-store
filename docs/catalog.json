@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "seq": 1797979750,
-  "published": "2026-12-22T22:49:10.026030500Z",
+  "seq": 1798119313,
+  "published": "2026-12-24T13:35:13.863199100Z",
   "store": {
     "name": "SW Store",
     "catalogUrls": ["https://reddcodes.github.io/sowest-store/catalog.json"]
@@ -88,14 +88,14 @@
       "carAccess": true,
       "models": ["IHU624G"],
       "grant": ["android.car.permission.CAR_SPEED"],
-      "versionCode": 25,
-      "versionName": "0.25",
+      "versionCode": 27,
+      "versionName": "0.27",
       "minSdk": 28,
-      "size": 3526262,
-      "sha256": "cb1cf71fe9568be7d8d5e49dba8b4fcf7eac732330815b427f0348ad8aebdc3e",
+      "size": 3526261,
+      "sha256": "6496b75b63df2585d907cd3a809d5eae80dcebf5754542daf9f27596bcd56ff2",
       "signer": "c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8",
-      "apk": "https://github.com/ReddCodes/sowest-store/releases/download/apps/dz.sowest.home-25.apk",
-      "updated": "2026-12-15",
+      "apk": "https://github.com/ReddCodes/sowest-store/releases/download/apps/dz.sowest.home-27.apk",
+      "updated": "2026-12-24",
       "icon": "https://reddcodes.github.io/sowest-store/icons/coolray3d-970e2a6a53.png"
     },
     {
