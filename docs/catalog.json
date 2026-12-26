@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "seq": 1798119313,
-  "published": "2026-12-24T13:35:13.863199100Z",
+  "seq": 1798308467,
+  "published": "2026-12-26T18:07:47.291150800Z",
   "store": {
     "name": "SW Store",
     "catalogUrls": ["https://reddcodes.github.io/sowest-store/catalog.json"]
@@ -80,8 +80,9 @@
         "en": "The car's 3D model, live from the car.\nTouch a window to open or close it (when parked)."
       },
       "changes": {
-        "fr": "Première version.",
-        "en": "First version."
+        "fr": "Améliorations de stabilité et de performances.",
+        "en": "Stability and performance improvements.",
+        "ar": "تحسينات في الثبات والأداء."
       },
       "category": "car",
       "dev": "Red",
@@ -97,6 +98,39 @@
       "apk": "https://github.com/ReddCodes/sowest-store/releases/download/apps/dz.sowest.home-27.apk",
       "updated": "2026-12-24",
       "icon": "https://reddcodes.github.io/sowest-store/icons/coolray3d-970e2a6a53.png"
+    },
+    {
+      "id": "voice",
+      "pkg": "dz.sowest.voice",
+      "name": "SW Voice",
+      "summary": {
+        "fr": "« Ya West » : l'assistant vocal qui pilote votre Coolray, en darija et en français.",
+        "en": "\"Ya West\": the voice assistant that controls your Coolray, in Darija and French.",
+        "ar": "«يا ويست»: المساعد الصوتي الذي يتحكم في سيارتك كولراي بالدارجة والفرنسية."
+      },
+      "description": {
+        "fr": "Vitres, toit, clim, musique, météo, horaires de prière et mosquée la plus proche.\nCommandes instantanées même sans internet.\nNouveau : alertes de la voiture (carburant, pneus, pluie avec vitre ouverte, moteur, porte).",
+        "en": "Windows, roof, A/C, music, weather, prayer times and the nearest mosque.\nInstant commands even offline.\nNew: car alerts (fuel, tyres, rain with a window open, engine, door)."
+      },
+      "changes": {
+        "fr": "Alertes de la voiture avec bannière et sons. Vitesse corrigée.",
+        "en": "Car alerts with a banner and sounds. Speed reading fixed.",
+        "ar": "تنبيهات السيارة مع لافتة وأصوات. تصحيح قراءة السرعة."
+      },
+      "category": "car",
+      "dev": "Red",
+      "carAccess": true,
+      "models": ["IHU624G"],
+      "grant": ["android.permission.RECORD_AUDIO", "android.car.permission.CAR_SPEED", "android.car.permission.CAR_ENERGY", "android.car.permission.CAR_TIRES", "android.car.permission.CAR_EXTERIOR_ENVIRONMENT", "android.car.permission.CAR_POWERTRAIN", "android.permission.ACCESS_FINE_LOCATION", "android.permission.ACCESS_COARSE_LOCATION"],
+      "versionCode": 5,
+      "versionName": "0.5",
+      "minSdk": 28,
+      "size": 49354196,
+      "sha256": "858ab3138efa2bb47e8d0c99d135fcaef0e2dc25e9a6382a47d7c85bc59d1b40",
+      "signer": "c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8",
+      "apk": "https://github.com/ReddCodes/sowest-store/releases/download/apps/dz.sowest.voice-5.apk",
+      "updated": "2026-12-26",
+      "icon": "https://reddcodes.github.io/sowest-store/icons/voice-9c42d89e2a.png"
     },
     {
       "id": "screenoff",
